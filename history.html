@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>History • FinX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <div class="brand">
+    <img src="assets/img/logo.svg" alt="FinX">
+    <h1>FinX</h1>
+  </div>
+  <div style="display:flex;align-items:center;gap:12px">
+    <span class="chip">Hi, <strong id="navName">User</strong></span>
+    <span class="chip">Balance: <strong id="navBalance">$0.00</strong></span>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="add-money.html">Add Money</a>
+    <a href="transfer.html">Transfer</a>
+    <a href="history.html">History</a>
+    <a href="#" id="logoutBtn">Logout</a>
+  </div>
+</div>
+
+<div class="dashboard">
+  <div class="cards">
+    <div class="card">
+      <h3>Transaction History</h3>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Date</th><th>Description</th><th>Type</th><th>Counterparty</th><th>Amount</th><th>Balance After</th>
+          </tr>
+        </thead>
+        <tbody id="historyBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="footer-space"></div>
+<div class="toast"></div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
